@@ -2,6 +2,8 @@
 
 # Brute Flies
 
+**[Play in your browser](https://mitchell-d00.github.io/Brute-Flies/)**
+
 A fly-duel game in a single HTML file. Two flies ram each other around a
 three-dimensional arena, and neither is fully under anyone's control: each fly
 keeps making turns of its own, and upgrades itself between rounds without
@@ -10,10 +12,6 @@ asking.
 ## Play
 
 Open `index.html` in any browser. There is nothing to install or build.
-
-To put it online, turn on GitHub Pages for this repository (Settings → Pages →
-deploy from the `main` branch, root folder). The game will be served at
-`https://<your-username>.github.io/<repo-name>/`.
 
 ## How it works
 
